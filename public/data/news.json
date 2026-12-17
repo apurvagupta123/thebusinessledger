@@ -1,136 +1,96 @@
 {
-  "lastUpdated": "2026-12-17T15:52:31+05:30",
+  "lastUpdated": "2026-12-17T22:19:25+05:30",
   "count": 25,
   "articles": [
     {
-      "title": "Willing to pick a Tata Group stock? Tata Motors vs Tata Steel: Which stock to buy amid Indian stock market's rebound?",
-      "excerpt": "Tata Group stock to buy: Experts believe Tata Motors offers an automobile growth story, while Tata Steel is a cyclical metals recovery play",
-      "url": "https://www.livemint.com/market/stock-market-news/willing-to-pick-a-tata-group-stock-tata-motors-vs-tata-steel-which-stock-to-buy-amid-indian-stock-markets-rebound-11797495418314.html",
+      "title": "Taiwan's Economy Is Booming On AI, But 9 In 10 Workers Are Missing Out | The Reason Why",
+      "excerpt": "Taiwan's challenge is no longer just to sustain the AI boom. It must manage the next phase of the investment cycle, address rising energy and infrastructure costs, and ensure that the gains extend beyond a handful of tec",
+      "url": "https://www.ndtvprofit.com/economy/taiwans-economy-is-booming-on-ai-but-9-in-10-workers-are-missing-out-the-reason-why-12479833#publisher=newsstand",
+      "source": "NDTV Profit",
+      "image": "https://c.ndtvimg.com/2026-11/u1qjr6ao_unsplash_625x300_16_November_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T22:14:05+05:30",
+      "category": "Markets",
+      "summary": "Taiwan's challenge is no longer just to sustain the AI boom. It must manage the next phase of the investment cycle, address rising energy and infrastructure costs, and ensure that the gains extend beyond a handful of tec"
+    },
+    {
+      "title": "HUL Shareholders Approve Raising Annual Commission Cap For Non",
+      "excerpt": "This commission is in addition to the sitting fee for attending the meetings of the Board of Directors or Committees.",
+      "url": "https://www.ndtvprofit.com/business/hul-shareholders-approve-raising-annual-commission-cap-for-non-executive-directors-to-rs-15-crore-from-rs-4-crore-12479817#publisher=newsstand",
+      "source": "NDTV Profit",
+      "image": "https://c.ndtvimg.com/proen/2024-07/fb225c62-0998-4748-b55d-e869d37ad9ca/HUL%20Products.%20(Source%20Sesa%20BQ%20Prime).jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T22:10:47+05:30",
+      "category": "Markets",
+      "summary": "This commission is in addition to the sitting fee for attending the meetings of the Board of Directors or Committees."
+    },
+    {
+      "title": "'Hotteshwari': Kareena Kapoor's Comment On Alia Bhatt's Post Amid Sara's 'Chachi' Row Sparks Online Reactions",
+      "excerpt": "Kareena Kapoor Khan called Alia Bhatt \"Hotteshwari\" on Instagram, but the comment sparked reactions as social media users brought back Sara Ali Khan's old \"chachi\" remark.",
+      "url": "https://www.ndtvprofit.com/entertainment/hotteshwari-kareena-kapoors-comment-on-alia-bhatts-post-amid-saras-chachi-row-sparks-online-reactions-12479698#publisher=newsstand",
+      "source": "NDTV Profit",
+      "image": "https://c.ndtvimg.com/2026-12/dho0p6oa2_kareenakapoorkhanaliabhatthotteshwaricomment_625x300_17_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T22:08:04+05:30",
+      "category": "Markets",
+      "summary": "Kareena Kapoor Khan called Alia Bhatt \"Hotteshwari\" on Instagram, but the comment sparked reactions as social media users brought back Sara Ali Khan's old \"chachi\" remark."
+    },
+    {
+      "title": "IIT Bombay Plans 24/7 Mental Health Support, More Psychiatrists For Students",
+      "excerpt": "In an official statement, IIT Bombay said it is building on its existing support frameworks by hiring additional psychiatrists at the campus hospital and setting up a dedicated Wellness Response Team (WRT).",
+      "url": "https://www.ndtvprofit.com/india/iit-bombay-plans-24-7-mental-health-support-more-psychiatrists-for-students-12479743#publisher=newsstand",
+      "source": "NDTV Profit",
+      "image": "https://c.ndtvimg.com/2026-12/i8xfrbpo6_iit-bombay_625x300_17_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T22:06:13+05:30",
+      "category": "Markets",
+      "summary": "In an official statement, IIT Bombay said it is building on its existing support frameworks by hiring additional psychiatrists at the campus hospital and setting up a dedicated Wellness Response Team (WRT)."
+    },
+    {
+      "title": "Peak XV Partners, Sequoia Capital Sell 9.8% Stake In Mamaearth Parent Honasa Consumer For Rs 1,636 Crore",
+      "excerpt": "Honasa Consumer found buyers among a broad pool of institutional investors, with Motilal Oswal Mutual Fund emerging as the biggest purchaser.",
+      "url": "https://www.ndtvprofit.com/markets/peak-xv-partners-sequoia-capital-sell-9-8-stake-in-mamaearth-parent-honasa-consumer-for-rs-1-636-crore-12479798#publisher=newsstand",
+      "source": "NDTV Profit",
+      "image": "https://c.ndtvimg.com/2025-12/117b6ad6_Desktop.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T22:04:36+05:30",
+      "category": "Markets",
+      "summary": "Honasa Consumer found buyers among a broad pool of institutional investors, with Motilal Oswal Mutual Fund emerging as the biggest purchaser."
+    },
+    {
+      "title": "US House Overrides Trump's Veto Of Epstein Files Bill By 415-5; Senate Vote Next",
+      "excerpt": "The House voted 415-5 to challenge the president's decision, with the bill now heading back to the Senate for another vote.",
+      "url": "https://www.ndtvprofit.com/world/us-house-overrides-trumps-veto-of-epstein-files-bill-by-415-5-senate-vote-next-12479682#publisher=newsstand",
+      "source": "NDTV Profit",
+      "image": "https://c.ndtvimg.com/2026-12/i7vn42004_donald-trump_625x300_08_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T22:02:46+05:30",
+      "category": "Markets",
+      "summary": "The House voted 415-5 to challenge the president's decision, with the bill now heading back to the Senate for another vote."
+    },
+    {
+      "title": "Idupu Kayitham Box Office Collection Day 7: Priyadarshi",
+      "excerpt": "Idupu Kayitham, starring Priyadarshi Pulikonda and Naga Durga, is a Telugu romantic family drama directed by Vamshi Reddy Dondapati.",
+      "url": "https://www.ndtvprofit.com/entertainment/idupu-kayitham-box-office-collection-day-7-priyadarshi-naga-durga-starrer-refuses-to-slow-down-12479532#publisher=newsstand",
+      "source": "NDTV Profit",
+      "image": "https://c.ndtvimg.com/2026-12/3ad6wyzzf_dupukayithamboxofficeday7_625x300_17_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T22:01:10+05:30",
+      "category": "Markets",
+      "summary": "Idupu Kayitham, starring Priyadarshi Pulikonda and Naga Durga, is a Telugu romantic family drama directed by Vamshi Reddy Dondapati."
+    },
+    {
+      "title": "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says",
+      "excerpt": "Hyundai Motor India faces intensifying competition and lost market share, but Motilal Oswal expects future launches to help turn performance around. The brokerage forecasts robust FY27–29 financial growth, with improving",
+      "url": "https://www.livemint.com/market/hyundai-motor-india-shares-can-upcoming-suv-and-ev-launches-restore-lost-market-share-heres-what-motilal-oswal-says-11797518625459.html",
       "source": "Mint",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/Tata_Motors_Tata_Steel_Shares_Stocks_to_buy_today_1797497537684_T4QZ_1797497537910_Bkpe_032b67b7-a383-493e-8b11-888121994eee_loy1.png",
-      "publishedAt": "2026-12-17T15:47:58+05:30",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/Hyundai_SUVs_1797524682029_JY9F_1797524717314_PKDG_259d165b-e4db-4ead-982a-3f936eb1f470_QdX0.png",
+      "publishedAt": "2026-12-17T21:55:58+05:30",
       "category": "Markets",
-      "summary": "Tata Group stock to buy: Experts believe Tata Motors offers an automobile growth story, while Tata Steel is a cyclical metals recovery play"
+      "summary": "Hyundai Motor India faces intensifying competition and lost market share, but Motilal Oswal expects future launches to help turn performance around. The brokerage forecasts robust FY27–29 financial growth, with improving"
     },
     {
-      "title": "Twist In Vijay Mallya Case: SC Pauses HC's Closure Remark, SBI Says Rs 8,751 Cr Still Due",
-      "excerpt": "The Supreme Court has stayed the Karnataka High Court's observation on closing recovery proceedings against Vijay Mallya, after SBI claimed Rs 8,751 crore remains recoverable.",
-      "url": "https://www.ndtvprofit.com/business/twist-in-vijay-mallya-case-sc-pauses-hcs-closure-remark-sbi-says-rs-8-751-cr-still-due-12477367#publisher=newsstand",
+      "title": "Nearly 1 In 2 UPI Payments Goes Through PhonePe: November's UPI Market Share Explained",
+      "excerpt": "PhonePe and Google Pay together processed 18.86 billion UPI transactions in November, accounting for 76.34% of total volume. PhonePe retained its lead with an individual market share of 44.93%.",
+      "url": "https://www.ndtvprofit.com/business/upi-november-market-share-phonepe-leads-paytm-holds-no-3-whatsapp-still-stuck-in-the-pack-12478890#publisher=newsstand",
       "source": "NDTV Profit",
-      "image": "https://c.ndtvimg.com/2026-01/cf269829_unnamed-10.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T15:30:43+05:30",
+      "image": "https://c.ndtvimg.com/2026-12/i60sxqoz5_upi-november-market-share-phonepe-leads-paytm-holds-no-3-whatsapp-still-stuck-in-the-pack_625x300_17_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T21:51:36+05:30",
       "category": "Markets",
-      "summary": "The Supreme Court has stayed the Karnataka High Court's observation on closing recovery proceedings against Vijay Mallya, after SBI claimed Rs 8,751 crore remains recoverable."
-    },
-    {
-      "title": "Stock Market Today: Sensex Recovers 600 Points From Day's Low, Nifty 50 Above 25,600; Trent Up 3%, ITC 2%",
-      "excerpt": "Social Worth Technologies and Lalbaba Engineering will make their stock market debuts on Thursday.",
-      "url": "https://www.ndtvprofit.com/markets/stock-market-today-live-december-17-2026-sensex-today-nifty-50-india-eu-trade-deal-wall-street-tech-stocks-it-stocks-auto-stocks-ipo-today-ipo-listing-12475882#publisher=newsstand",
-      "source": "NDTV Profit",
-      "image": "https://c.ndtvimg.com/2026-12/62v4pq541_stock-market-today_625x300_10_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T15:30:32+05:30",
-      "category": "Markets",
-      "summary": "Social Worth Technologies and Lalbaba Engineering will make their stock market debuts on Thursday."
-    },
-    {
-      "title": "Lupin Shares Jump Over 2.5% On Launch Of Eco",
-      "excerpt": "Lupin shares rose 2.55% after the company launched Esiflo 250 GreenHaler, a pressurised metered-dose inhaler that uses a lower-emission propellant. The company estimates more than 90% lower propellant-related greenhouse ",
-      "url": "https://www.ndtvprofit.com/markets/lupin-shares-jump-over-2-on-launch-of-eco-friendly-inhaler-12477504#publisher=newsstand",
-      "source": "NDTV Profit",
-      "image": "https://c.ndtvimg.com/2026-12/v1o0z7eob_lupin-shares-jump-over-2-on-launch-of-ecofriendly-inhaler_625x300_17_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T15:29:17+05:30",
-      "category": "Markets",
-      "summary": "Lupin shares rose 2.55% after the company launched Esiflo 250 GreenHaler, a pressurised metered-dose inhaler that uses a lower-emission propellant. The company estimates more than 90% lower propellant-related greenhouse "
-    },
-    {
-      "title": "Indian banks face worst cash crunch in 21 months on tax outflows",
-      "excerpt": "Indian banks face worst cash crunch in 21 months on tax outflows The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNdEZ0bUhMT001SzNMeTZmeFY1WnprZFRfblQweEpxSlNidFd5TzhqUFF1NEVpVlM5bmt1dldFalVLSWhXRDRFQzlwaDZFWlc5QWVBU0ZWaGZYeUNOQ3BUQm9lNDhoWkl5U0JhNTZKYmNWb20yMG5nU0pNSWQ4R0FxcUN0ejVseGQwQ2tULTVKcHFxSENTUkFwck5KYjdNbzIwOHUwQnJpaENiX3VEZzZIUVB3RFEyUFI1QjZpUjU5SG9qR0haTkxPS1I5aDdQcE1mUGhIa2pSUFZoNTN6ek1LbnBUZWpOSVBOTi0tQXJqcnJxVHZfNU5BVGdrWGJsekVRTE9JX1RwVjAzQy1XblV6R3c0UVJQYkIzdWxSMHVwUldkUTV6NG9BUzlZT202YS02WlE4Uk5nd2xSQ0ZvWDNfNnlwT01zQmtTWG5QaGhWZ9IB6wFBVV95cUxPUWN0U210REZyZjY1ZnN4bFlnTFhQVDVNZnIwcnFnd0o5NkdLYWxqOXVKc0ZEUWl6QXNPUm9Mb3NOZEhUOTZpRFBNbmMxZHRXaklzLWpiZFhZWmZONTBFVFdrUGQ4bEpYODJtZjh5LXA2X0ExZVc0VjhQMzF5VU9yQVM1X29fZjI5WUU4N281OXhpenlnNXlKdWE2cHAtcmVwLV96SFJlVWJ6SlJobEk3ZnY4WHBFR3liYmZ1NzJ1aG9MY19PNjFjdF9MV2t2bmNCLXM5RmNKN2RpYm5ZV3RUZ21tTzZPbC1KZ2I4?oc=5",
-      "source": "The Economic Times",
-      "image": null,
-      "publishedAt": "2026-12-17T15:25:15+05:30",
-      "category": "Economy",
-      "summary": "Indian banks face worst cash crunch in 21 months on tax outflows The Economic Times"
-    },
-    {
-      "title": "Noida International Airport Gets A New CEO: Who Is Sanjay Khanna?",
-      "excerpt": "Noida International Airport's account stated that it is looking forward to welcoming Khanna to its leadership team.",
-      "url": "https://www.ndtvprofit.com/business/noida-international-airport-gets-a-new-ceo-who-is-sanjay-khanna-12477500#publisher=newsstand",
-      "source": "NDTV Profit",
-      "image": "https://c.ndtvimg.com/2026-12/c9aviryqe_sanjay-khanna_625x300_17_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T15:21:49+05:30",
-      "category": "Markets",
-      "summary": "Noida International Airport's account stated that it is looking forward to welcoming Khanna to its leadership team."
-    },
-    {
-      "title": "Bonus issue, dividend on cards: Up 323% from 52-week low, this multibagger small-cap stock board to meet on Dec 23",
-      "excerpt": "Shukra MedTech shares hit a 52-week high after the company said its December 23 board meeting would consider a bonus issue, a ₹0.50-per-share dividend and an increase in authorised share capital. The proposals require ap",
-      "url": "https://www.livemint.com/market/stock-market-news/bonus-issue-dividend-on-cards-up-323-from-52-week-low-this-multibagger-small-cap-stock-board-to-meet-on-dec-23-11797498042928.html",
-      "source": "Mint",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/Bonus_Issue_and_Dividend_Wealth_1797500621298_F8zc_1797500634534_u62f_a5f845a0-f7ad-4a4f-9420-fa4eecc1842a_ZOEs.png",
-      "publishedAt": "2026-12-17T15:16:24+05:30",
-      "category": "Markets",
-      "summary": "Shukra MedTech shares hit a 52-week high after the company said its December 23 board meeting would consider a bonus issue, a ₹0.50-per-share dividend and an increase in authorised share capital. The proposals require ap"
-    },
-    {
-      "title": "Dividend jackpot: Who paid the biggest dividends in 2026? TCS, HDFC Bank, ITC, Infosys or ONGC? Top 7 companies ranked",
-      "excerpt": "TCS led the 2026 dividend rankings with ₹112 per share and an aggregate payout of ₹40,521.60 crore. Infosys, HDFC Bank, ONGC, ITC, Coal India and HCL Tech also featured among the leading dividend-paying companies.",
-      "url": "https://www.livemint.com/market/stock-market-news/dividend-jackpot-who-paid-the-biggest-dividends-in-2026-tcs-hdfc-bank-itc-infosys-or-ongc-top-7-companies-ranked-11797497394750.html",
-      "source": "Mint",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/Dividend__1797500396902_hgSQ_1797500397083_BndT_228bf721-ea44-4516-96e3-8fe60e572074_PtLY.png",
-      "publishedAt": "2026-12-17T15:12:07+05:30",
-      "category": "Markets",
-      "summary": "TCS led the 2026 dividend rankings with ₹112 per share and an aggregate payout of ₹40,521.60 crore. Infosys, HDFC Bank, ONGC, ITC, Coal India and HCL Tech also featured among the leading dividend-paying companies."
-    },
-    {
-      "title": "Virat Kohli's Special Gesture For Jasprit Bumrah Goes Viral After India's Win Over Sri Lanka: Watch",
-      "excerpt": "India levelled the three-match series 1-1 with a convincing win, but Kohli and Bumrah's viral moment stole the spotlight.",
-      "url": "https://www.ndtvprofit.com/sports/virat-kohlis-special-gesture-for-jasprit-bumrah-goes-viral-after-indias-win-over-sri-lanka-watch-12477461#publisher=newsstand",
-      "source": "NDTV Profit",
-      "image": "https://c.ndtvimg.com/2026-12/1iwfoyu9m_bcci_625x300_17_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T15:11:52+05:30",
-      "category": "Markets",
-      "summary": "India levelled the three-match series 1-1 with a convincing win, but Kohli and Bumrah's viral moment stole the spotlight."
-    },
-    {
-      "title": "Reliance Industries stock falls 10% in a month; Will Venezuela oil deal revive investor interest? Buy?",
-      "excerpt": "Reliance Industries' shares have declined nearly 10 per cent in a month and are down 21.40 per cent so far in 2026. Will the new Venezuela oil deal revive investor interest, and what should shareholders do now?",
-      "url": "https://www.livemint.com/market/stock-market-news/reliance-industries-stock-falls-10-in-a-month-will-venezuela-oil-deal-revive-investor-interest-buy-11797495643465.html",
-      "source": "Mint",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/reliance_industries_share_price_1797500235468_xCdq_1797500238621_nnul_8a6b5f57-b32d-4428-91a7-c35d3736aa01_rMWu.png",
-      "publishedAt": "2026-12-17T15:09:23+05:30",
-      "category": "Markets",
-      "summary": "Reliance Industries' shares have declined nearly 10 per cent in a month and are down 21.40 per cent so far in 2026. Will the new Venezuela oil deal revive investor interest, and what should shareholders do now?"
-    },
-    {
-      "title": "OTT Releases: South Indian Movies And Series Across Tamil, Malayalam And Kannada Languages That Stood Out",
-      "excerpt": "Across Tamil, Malayalam, Telugu and Kannada, filmmakers explored compelling stories, intriguing characters and a range of genres that kept audiences hooked.",
-      "url": "https://www.ndtvprofit.com/entertainment/ott-releases-tamil-malayalam-and-kannada-web-series-movies-that-stood-out-on-netflix-amazon-prime-sonyliv-jio-hotstar-12477185#publisher=newsstand",
-      "source": "NDTV Profit",
-      "image": "https://c.ndtvimg.com/2026-12/gblz5p4t1_south-ott-best_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T14:56:42+05:30",
-      "category": "Markets",
-      "summary": "Across Tamil, Malayalam, Telugu and Kannada, filmmakers explored compelling stories, intriguing characters and a range of genres that kept audiences hooked."
-    },
-    {
-      "title": "IGI's Lab-Grown Diamond Bet Pays Off. But Falling Prices Pose A Risk",
-      "excerpt": "International Gemological Institute's early entry into lab-grown diamond certification has helped it build market share, as rising volumes drive revenue growth. However, pricing pressure and customer concentration remain",
-      "url": "https://www.ndtvprofit.com/business/opinion-igis-lab-grown-diamond-bet-pays-off-but-falling-prices-pose-a-risk-12477377#publisher=newsstand",
-      "source": "NDTV Profit",
-      "image": "https://c.ndtvimg.com/2026-12/zqxa9u8qh_igi_625x300_17_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T14:55:59+05:30",
-      "category": "Markets",
-      "summary": "International Gemological Institute's early entry into lab-grown diamond certification has helped it build market share, as rising volumes drive revenue growth. However, pricing pressure and customer concentration remain"
-    },
-    {
-      "title": "Vijay Mallya Case: Supreme Court Stays Karnataka High Court's Suggestion To Close Recovery Proceedings",
-      "excerpt": "The Supreme Court issued notice on SBI's appeal against the Karnataka High Court's ruling on pledged United Breweries shares and restrained the lender from liquidating the disputed shares.",
-      "url": "https://www.ndtvprofit.com/business/vijay-mallya-case-supreme-court-stays-karnataka-high-courts-suggestion-to-close-recovery-proceedings-12477355#publisher=newsstand",
-      "source": "NDTV Profit",
-      "image": "https://c.ndtvimg.com/2026-12/7b9qdyt1l_vijay-mallya_625x300_17_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T14:50:45+05:30",
-      "category": "Markets",
-      "summary": "The Supreme Court issued notice on SBI's appeal against the Karnataka High Court's ruling on pledged United Breweries shares and restrained the lender from liquidating the disputed shares."
+      "summary": "PhonePe and Google Pay together processed 18.86 billion UPI transactions in November, accounting for 76.34% of total volume. PhonePe retained its lead with an individual market share of 44.93%."
     },
     {
       "title": "Gold, Silver Rates Today, December 17, LIVE Updates: Check 24k, 22k, 18k City",
@@ -138,119 +98,159 @@
       "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-december-17-live-updates-check-24k-22k-18k-city-wise-gold-rates-in-mumbai-delhi-ncr-ahmedabad-bengaluru-chennai-hyderabad-12475525#publisher=newsstand",
       "source": "NDTV Profit",
       "image": "https://c.ndtvimg.com/2026-12/jdv0hv5a8_jewellery-gold_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T14:48:55+05:30",
+      "publishedAt": "2026-12-17T21:47:28+05:30",
       "category": "Markets",
       "summary": "Gold prices steadied after a steep fall amid a stronger dollar and expectations the Federal Reserve interest rate hike. Spot gold price rose 0.1% to $3,660.02 an ounce, after falling 1.2% in the previous session."
     },
     {
-      "title": "Ixigo's Yatra bet: from booking trains to managing corporate travel",
-      "excerpt": "The ₹1,730 crore acquisition will give Ixigo access to Yatra's corporate network, opening up cross-selling and technology-led cost synergies.",
-      "url": "https://www.livemint.com/market/mark-to-market/ixigo-yatra-acquisition-deal-value-strategic-benefits-11797492988375.html",
+      "title": "Govt Plans Big Governance Shake-Up For SBI, PSU Banks: What The New Banking Bill Proposes",
+      "excerpt": "The Bill is intended to propose reforms to align banking laws with modern regulatory practices, and reduce operational rigidities in PSU banks.",
+      "url": "https://www.ndtvprofit.com/business/govt-plans-big-governance-shake-up-for-sbi-psu-banks-what-the-new-banking-bill-proposes-12479464#publisher=newsstand",
+      "source": "NDTV Profit",
+      "image": "https://c.ndtvimg.com/2025-12/e25eae7e_Close_view_of_SBI_signage__logo_at_bank_s_exterior___Source_Vijay_Sartape_BQ_Prime__State_Bank_of_In.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T21:38:16+05:30",
+      "category": "Markets",
+      "summary": "The Bill is intended to propose reforms to align banking laws with modern regulatory practices, and reduce operational rigidities in PSU banks."
+    },
+    {
+      "title": "Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points",
+      "excerpt": "A chip-led rebound pushed the Nasdaq up nearly 3%. The gains came even as Treasury yields rose and economic data gave mixed signals.",
+      "url": "https://www.ndtvprofit.com/markets/three-reasons-why-us-stock-markets-are-rising-nasdaq-spikes-nearly-3-dow-jumps-700-points-12479624#publisher=newsstand",
+      "source": "NDTV Profit",
+      "image": "https://c.ndtvimg.com/2026-09/67i6grcg_oil_625x300_03_September_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T21:37:03+05:30",
+      "category": "Markets",
+      "summary": "A chip-led rebound pushed the Nasdaq up nearly 3%. The gains came even as Treasury yields rose and economic data gave mixed signals."
+    },
+    {
+      "title": "This smallcap textile stock rallies 75% in 2026 so far, PL Capital sees 23% upside",
+      "excerpt": "Arvind Limited shares rose 1.64% to ₹558.05 on Thursday, extending recent gains. PL Capital initiated coverage with a Buy rating and a ₹678 target, implying 23% upside, citing garmenting-led growth, expansion in Advanced",
+      "url": "https://www.livemint.com/market/stock-market-news/this-smallcap-textile-stock-rallies-75-in-2026-so-far-pl-capital-sees-23-upside-should-you-buy-check-target-price-11797522992883.html",
       "source": "Mint",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/G3SVtCOWcAIWxLF_1771056212088_1771056234939_1797498243232_o09O_4a0bab1f-6f2a-40bd-948b-6340202b07aa_2T7C.jpg",
-      "publishedAt": "2026-12-17T14:40:22+05:30",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/Arvind_Textiles_Stock_Recommendation_1797523052285_c5Fe_1797523060365_tfG9_3f80ce72-4464-4be5-8d8c-7e71fa73e277_04S9.png",
+      "publishedAt": "2026-12-17T21:29:02+05:30",
       "category": "Markets",
-      "summary": "The ₹1,730 crore acquisition will give Ixigo access to Yatra's corporate network, opening up cross-selling and technology-led cost synergies."
+      "summary": "Arvind Limited shares rose 1.64% to ₹558.05 on Thursday, extending recent gains. PL Capital initiated coverage with a Buy rating and a ₹678 target, implying 23% upside, citing garmenting-led growth, expansion in Advanced"
     },
     {
-      "title": "Carlsberg India IPO: what’s actually brewing for investors",
-      "excerpt": "Carlsberg India’s ₹3,673-crore IPO offers investors a fast-growing brewer, but its profits are lagging sales. Here are the risks investors should weigh before subscribing to the IPO",
-      "url": "https://www.livemint.com/market/ipo/carlsberg-india-ipo-stock-market-investors-beer-market-india-alcohol-industry-11797492923697.html",
+      "title": "Can India Help End The Ukraine War? What's The '3",
+      "excerpt": "PM Modi's high-level interaction with Zelensky, their second meeting this year, took place shortly after the India-EU Leaders' meeting, where PM Modi dined with European Union heads of state and government.",
+      "url": "https://www.ndtvprofit.com/world/can-india-help-end-the-ukraine-war-whats-the-3-part-peace-plan-modi-took-to-zelensky-12479527#publisher=newsstand",
+      "source": "NDTV Profit",
+      "image": "https://c.ndtvimg.com/2026-12/0zxrc3shd_modi-zelensky_625x300_17_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T21:26:09+05:30",
+      "category": "Markets",
+      "summary": "PM Modi's high-level interaction with Zelensky, their second meeting this year, took place shortly after the India-EU Leaders' meeting, where PM Modi dined with European Union heads of state and government."
+    },
+    {
+      "title": "Google Launches Gemini Live Duplex 1, AI Model That Can See, Listen And Speak At Once",
+      "excerpt": "Gemini Live Duplex 1 can process camera feeds and screen sharing while responding, making voice interactions more fluid and responsive.",
+      "url": "https://www.ndtvprofit.com/technology/google-launches-gemini-live-duplex-1-ai-model-that-can-see-listen-and-speak-at-once-12479425#publisher=newsstand",
+      "source": "NDTV Profit",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-.width-1600.format-webp_7Vx75Xw.webp?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T21:20:54+05:30",
+      "category": "Markets",
+      "summary": "Gemini Live Duplex 1 can process camera feeds and screen sharing while responding, making voice interactions more fluid and responsive."
+    },
+    {
+      "title": "Nvidia Scandal: Lutnick Tells Senators Alice Huang Will Be Indicted 'Soon’",
+      "excerpt": "US Commerce Secretary Howard Lutnick told senators that Alice Huang could be indicted soon in an investigation into the alleged diversion of Nvidia AI chips to China. The hearing also raised questions about delays in bla",
+      "url": "https://www.ndtvprofit.com/business/nvidia-scandal-lutnick-tells-senators-alice-huang-will-be-indicted-soon-12479461#publisher=newsstand",
+      "source": "NDTV Profit",
+      "image": "https://c.ndtvimg.com/2026-12/2ltvrawku_nvidia-scandal-lutnick-tells-senators-alice-huang-will-be-indicted-soon_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T21:20:29+05:30",
+      "category": "Markets",
+      "summary": "US Commerce Secretary Howard Lutnick told senators that Alice Huang could be indicted soon in an investigation into the alleged diversion of Nvidia AI chips to China. The hearing also raised questions about delays in bla"
+    },
+    {
+      "title": "Govt releases climate finance taxonomy to boost green investments in India",
+      "excerpt": "Govt releases climate finance taxonomy to boost green investments in India Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObWJNN2ZPaEdoWFFpazhoa081RG5OQmx1OTJaZ2diWG9LeGQtNkpFbHBKMl9PZVVaaGZlY1NtX2RVZ1RkR2pZWnNpbDhrZHduOU1jNkkyRjRoc2RDSlVxZDF0Z3BUazdRbXBncmw4V0ZKQVdtMXFqMlNxcnM1MzRnMVQtRzR6b1RXQlFxTzBBb3g5c2ZSenJlNU02V192bVBxczdsNmdJdmQ0SDNPYktVY1FaN04tM1Z1U1pRbVlxT0tEcDI5dTlTYmZ2YU5xaWZ1S1N4TmJEN0rSAd4BQVVfeXFMUHZLR2lPNFFpUDV1YXp2NjJwelBPQk9iVXR1UkJuQ25IVG1hTEt2U3IyeDRDWHJLd2pmYkVTcDRrNUQtYVE2ejU2UExEZVFTdlphYVg2MWRJdDBTbUw2QkYzOHpfRnd3ZzFJODM4SFFnUXM2VmJtZnQtSGtHcjNEY25VZWpWQWhROHlnMUJ0dWVGZDdzdmhNVEFBREVlMExGcHdzclE0dkdwN01aMVNwUFVGMGljWmxsaWstY3AyTnk3S2dKM25KUmM3cW1rZ2xRY3JUSzNnQy1tZERLR2ln?oc=5",
+      "source": "Business Standard",
+      "image": null,
+      "publishedAt": "2026-12-17T21:19:25+05:30",
+      "category": "Economy",
+      "summary": "Govt releases climate finance taxonomy to boost green investments in India Business Standard"
+    },
+    {
+      "title": "639% return in 2 years! This smallcap stock offers 10 bonus shares for every 1 held, record date ahead",
+      "excerpt": "Sobhagya Mercantile shares will remain in focus on December 18, the record date for its 10:1 bonus issue. The stock closed 5% higher at ₹1,949.75 on Thursday after hitting upper circuits for three straight sessions.",
+      "url": "https://www.livemint.com/market/stock-market-news/639-return-in-3-years-this-smallcap-stock-offers-10-bonus-shares-for-every-1-held-record-date-ahead-do-you-own-it-11797520789307.html",
       "source": "Mint",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/SME_IPO_1756099341077_1756099345044_1797498832625_dOC9_54b59bd0-c25c-4dd1-b76e-ed37edee875c_l7OJ.png",
-      "publishedAt": "2026-12-17T14:39:49+05:30",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/Bonus_Share_Stock_Growth_1797522226991_Z7hw_1797522235409_2pqK_aa1fde8e-92c5-4435-9204-380b42cdb17a_vmAx.png",
+      "publishedAt": "2026-12-17T21:15:25+05:30",
       "category": "Markets",
-      "summary": "Carlsberg India’s ₹3,673-crore IPO offers investors a fast-growing brewer, but its profits are lagging sales. Here are the risks investors should weigh before subscribing to the IPO"
+      "summary": "Sobhagya Mercantile shares will remain in focus on December 18, the record date for its 10:1 bonus issue. The stock closed 5% higher at ₹1,949.75 on Thursday after hitting upper circuits for three straight sessions."
     },
     {
-      "title": "Temba Bavuma's Big IPL Warning After Overseas Stars Opt For PSL, Joe Root Reacts To Mega Deals",
-      "excerpt": "While Temba Bavuma has raised questions about the future of the IPL following several overseas withdrawals, Joe Root has reacted to the auction success of England teammates Sonny Baker and Dan Lawrence.",
-      "url": "https://www.ndtvprofit.com/sports/temba-bavumas-big-ipl-warning-after-overseas-stars-opt-for-psl-joe-root-reacts-to-mega-deals-12477283#publisher=newsstand",
-      "source": "NDTV Profit",
-      "image": "https://c.ndtvimg.com/2026-12/d21m84j5z_temba_625x300_17_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T14:39:09+05:30",
-      "category": "Markets",
-      "summary": "While Temba Bavuma has raised questions about the future of the IPL following several overseas withdrawals, Joe Root has reacted to the auction success of England teammates Sonny Baker and Dan Lawrence."
-    },
-    {
-      "title": "Anjali LabTech IPO: Can its lucrative machine business offset the risks of making diamonds?",
-      "excerpt": "Diamond-growing machines account for a third of Anjali LabTech’s revenue but nearly two-thirds of its segment profits. Can the company sustain its enviable profitability as it bets big on growing diamonds amid falling re",
-      "url": "https://www.livemint.com/market/stock-market-news/anjali-labtech-ipo-lgd-machinery-business-growth-risks-11797479611319.html",
+      "title": "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out",
+      "excerpt": "Wall Street extended its rebound for a second day, with the Nasdaq gaining 3% and Nvidia surging 10% as investors returned to AI-linked stocks. Despite the rally, the S&amp;P 500 remains about 9% below its record high an",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html",
       "source": "Mint",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/1000026682_1755147126938_1755147130833_1797497873861_vhku_65570c82-8908-41eb-9cda-935c2b54aa75_MMrD.jpg",
-      "publishedAt": "2026-12-17T14:32:05+05:30",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/wall_street_1797522181741_1nxs_1797522191953_7fES__1797522247984_aNJQ_1797522248265_tz18_9160de56-7daa-4ab0-9c18-c605f43cae27_FiR0.png",
+      "publishedAt": "2026-12-17T21:15:18+05:30",
       "category": "Markets",
-      "summary": "Diamond-growing machines account for a third of Anjali LabTech’s revenue but nearly two-thirds of its segment profits. Can the company sustain its enviable profitability as it bets big on growing diamonds amid falling re"
+      "summary": "Wall Street extended its rebound for a second day, with the Nasdaq gaining 3% and Nvidia surging 10% as investors returned to AI-linked stocks. Despite the rally, the S&amp;P 500 remains about 9% below its record high an"
     },
     {
-      "title": "Avengers: Doomsday Faces Harsh Reviews, Russo Brothers Ask Fans To Form Their Own Opinions",
-      "excerpt": "Amid the negative reviews for Avengers: Doomsday, director Joe Russo has asked fans not to let others decide what they should think about the film.",
-      "url": "https://www.ndtvprofit.com/entertainment/russo-brothers-break-silence-on-avengers-doomsday-s-poor-ratings-say-its-not-a-safe-movie-12477183#publisher=newsstand",
+      "title": "Govt Scraps Export Levy On ATF, Cuts Diesel Duty To Rs 0.50/Litre; No Change In Pump Prices Tax",
+      "excerpt": "The Centre has scrapped the export duty on aviation turbine fuel and slashed the diesel export levy to 50 paise per litre under its latest fortnightly review.",
+      "url": "https://www.ndtvprofit.com/business/govt-scraps-export-levy-on-atf-cuts-diesel-duty-to-rs-0-50-litre-no-change-in-pump-prices-tax-12479442#publisher=newsstand",
       "source": "NDTV Profit",
-      "image": "https://c.ndtvimg.com/2026-12/nf0nn4yvo_russo-brothers-and-doomsday_625x300_17_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T14:30:56+05:30",
+      "image": "https://c.ndtvimg.com/2026-06/rmcsfn4_petrol-and-diesel-price_625x300_02_June_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T21:13:43+05:30",
       "category": "Markets",
-      "summary": "Amid the negative reviews for Avengers: Doomsday, director Joe Russo has asked fans not to let others decide what they should think about the film."
+      "summary": "The Centre has scrapped the export duty on aviation turbine fuel and slashed the diesel export levy to 50 paise per litre under its latest fortnightly review."
     },
     {
-      "title": "Hrithik Roshan Shares Get-Together Photo Featuring Girlfriend Saba Azad, Ex",
-      "excerpt": "After 14 years of marriage, Hrithik and his ex-wife Sussanne have moved on, with the actor dating musician Saba Azad and Sussanne being with actor Arslan Goni.",
-      "url": "https://www.ndtvprofit.com/entertainment/hrithik-roshan-shares-get-together-photo-featuring-girlfriend-saba-azad-ex-wife-sussanne-khan-12477260#publisher=newsstand",
+      "title": "'Pheku Super League': Rajasthan Royals Take Dig At PSL In Viral Video",
+      "excerpt": "Marsh, Livingstone and Jansen have all been linked to developments involving the PSL after the IPL retention deadline.",
+      "url": "https://www.ndtvprofit.com/sports/pheku-super-league-rajasthan-royals-take-dig-at-psl-in-viral-video-watch-12479550#publisher=newsstand",
       "source": "NDTV Profit",
-      "image": "https://c.ndtvimg.com/2026-12/90uiamdvf_hrithik_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T14:30:06+05:30",
+      "image": "https://c.ndtvimg.com/2026-12/wniydhvli_rajasthan-royals-psl_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T21:13:08+05:30",
       "category": "Markets",
-      "summary": "After 14 years of marriage, Hrithik and his ex-wife Sussanne have moved on, with the actor dating musician Saba Azad and Sussanne being with actor Arslan Goni."
+      "summary": "Marsh, Livingstone and Jansen have all been linked to developments involving the PSL after the IPL retention deadline."
     },
     {
-      "title": "Banks, NBFCs Or Capital Goods? ASK Private Wealth CIO's Bets For 2027",
-      "excerpt": "Vinay Jaising believes recent corrections in banking stocks could offer investors an opportunity, while capital goods companies stand to benefit from rising infrastructure and data centre investments.",
-      "url": "https://www.ndtvprofit.com/markets/ask-private-wealth-cio-sees-opportunity-in-banks-nbfcs-and-capital-goods-stocks-12477169#publisher=newsstand",
+      "title": "SBI, PSU Banks, GST And Anti-Doping: The 6 New Bills Govt Plans For Winter Session",
+      "excerpt": "Proposed legislation includes banking governance reforms, three GST amendments, changes to anti-doping law and an extension of special provisions for Delhi.",
+      "url": "https://www.ndtvprofit.com/business/sbi-psu-banks-gst-and-anti-doping-the-6-new-bills-govt-plans-for-winter-session-12479466#publisher=newsstand",
       "source": "NDTV Profit",
-      "image": "https://c.ndtvimg.com/2026-12/dklouy720_banking-and-capital-goods-stocks-in-focus_625x300_17_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T14:29:30+05:30",
+      "image": "https://c.ndtvimg.com/2026-12/r7th217a0_delimitation-debate-ani_625x300_01_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T21:11:12+05:30",
       "category": "Markets",
-      "summary": "Vinay Jaising believes recent corrections in banking stocks could offer investors an opportunity, while capital goods companies stand to benefit from rising infrastructure and data centre investments."
+      "summary": "Proposed legislation includes banking governance reforms, three GST amendments, changes to anti-doping law and an extension of special provisions for Delhi."
     },
     {
-      "title": "Stocks to buy for short term: Nestle, Prestige, Star Health - Kotak Neo suggests 3 shares | Check targets, stop loss",
-      "excerpt": "Indian markets fell to three-week lows as surging crude prices outweighed optimism over the India-EU trade deal. His short-term picks are Nestle India, Prestige Estates and Star Health, with targets of ₹1,400, ₹1,850 and",
-      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-short-term-nestle-prestige-star-health-kotak-neo-suggests-3-shares-check-targets-stop-loss-11797495261179.html",
-      "source": "Mint",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/Diversified_Investment_Portfolio_Showcase_17974956_1797495661264_oHZq_1797495661401_xwOv_b715ce88-9bf7-4c43-91db-04597899ea64_Kjmm.png",
-      "publishedAt": "2026-12-17T14:28:06+05:30",
-      "category": "Markets",
-      "summary": "Indian markets fell to three-week lows as surging crude prices outweighed optimism over the India-EU trade deal. His short-term picks are Nestle India, Prestige Estates and Star Health, with targets of ₹1,400, ₹1,850 and"
-    },
-    {
-      "title": "IndusInd shifts from firefighting to growth, but execution will be key",
-      "excerpt": "From its 52-week low of ₹750.50 in March 2026, the stock has rallied 30%. However, so far in CY26, it has fetched 10% returns, largely in line with the Nifty Private Bank Index. Can the bank’s new three-year roadmap cata",
-      "url": "https://www.livemint.com/market/mark-to-market/indusind-bank-three-year-growth-roadmap-roa-targets-11797489022878.html",
-      "source": "Mint",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/INDUSIND-BANK-PROBE--0_1787934183785_1787934201542_7d598df9-5e4c-45f8-9b3b-144e7f8bad10_1797497038401_FBAb_4782ecd6-9e70-4153-89c4-6e5f57e70f03_V6Tg.JPG",
-      "publishedAt": "2026-12-17T14:21:21+05:30",
-      "category": "Markets",
-      "summary": "From its 52-week low of ₹750.50 in March 2026, the stock has rallied 30%. However, so far in CY26, it has fetched 10% returns, largely in line with the Nifty Private Bank Index. Can the bank’s new three-year roadmap cata"
-    },
-    {
-      "title": "Cognizant Salary Hike 2027: Eligible Employees To Get Pay Increase From April, What We Know",
-      "excerpt": "The spokesperson said the hikes will come on top of the ongoing promotion cycles across all levels",
-      "url": "https://www.ndtvprofit.com/business/cognizant-salary-hike-2027-eligible-employees-to-get-pay-increase-from-april-what-we-know-12477204#publisher=newsstand",
+      "title": "'No Minors Should Be Permitted...': Hyderabad Police Warns Pubs, Bars Ahead Of New Year",
+      "excerpt": "Organisers must install CCTV at entrances and parking areas, provide security, prevent drug use and arrange safe rides for drunk guests.",
+      "url": "https://www.ndtvprofit.com/india/no-minors-should-be-permitted-hyderabad-police-warns-pubs-bars-ahead-of-new-year-12479397#publisher=newsstand",
       "source": "NDTV Profit",
-      "image": "https://c.ndtvimg.com/2026-05/ijauf39g_cognizant_625x300_05_May_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T14:21:09+05:30",
+      "image": "https://c.ndtvimg.com/2026-12/9t4mn01i2_v_625x300_17_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T21:10:55+05:30",
       "category": "Markets",
-      "summary": "The spokesperson said the hikes will come on top of the ongoing promotion cycles across all levels"
+      "summary": "Organisers must install CCTV at entrances and parking areas, provide security, prevent drug use and arrange safe rides for drunk guests."
     },
     {
-      "title": "30-Year-Old Man Shares How He Reached Rs 50 Lakh FD Savings With Modest Salary",
-      "excerpt": "According to the user's account, he made this decision despite his friends suggesting him to invest in SIPs, which could have generated higher returns.",
-      "url": "https://www.ndtvprofit.com/personal-finance/30-year-old-man-shares-how-he-reached-rs-50-lakh-fd-savings-with-modest-salary-12477150#publisher=newsstand",
+      "title": "US Stock Market Today: Nasdaq Jumps 2%, Nvidia Soars 9% As Tech Rebound Gathers Steam",
+      "excerpt": "US stocks extended their rebound for a second session, with the Nasdaq rising 2.1% as Nvidia shares surged, while gains in chipmakers and heavyweight technology stocks lifted Wall Street.",
+      "url": "https://www.ndtvprofit.com/markets/us-stock-market-today-nasdaq-jumps-2-nvidia-soars-8-as-tech-rebound-gathers-steam-12479223#publisher=newsstand",
       "source": "NDTV Profit",
-      "image": "https://c.ndtvimg.com/2026-12/l3h5v19e1_savings-fd-pexels_625x300_10_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-17T14:17:40+05:30",
+      "image": "https://c.ndtvimg.com/2026-07/efn28r4g_us-stock-futures_625x300_23_July_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T21:06:41+05:30",
       "category": "Markets",
-      "summary": "According to the user's account, he made this decision despite his friends suggesting him to invest in SIPs, which could have generated higher returns."
+      "summary": "US stocks extended their rebound for a second session, with the Nasdaq rising 2.1% as Nvidia shares surged, while gains in chipmakers and heavyweight technology stocks lifted Wall Street."
+    },
+    {
+      "title": "Maatrubhumi Box Office Collection Day 14: Salman Khan Film Continues To Stay In The Race, Check Earnings",
+      "excerpt": "Apoorva Lakhia's Maatrubhumi: May War Rest in Peace is a gripping war drama inspired by the 2020 Galwan clash, with Salman Khan playing a character inspired by late Colonel B Santosh Babu.",
+      "url": "https://www.ndtvprofit.com/entertainment/maatrubhumi-box-office-collection-day-14-salman-khan-film-continues-to-stay-in-the-race-check-earnings-12479440#publisher=newsstand",
+      "source": "NDTV Profit",
+      "image": "https://c.ndtvimg.com/2026-12/19c0l20oh_maatrubhumiboxofficeday14salmankhan_625x300_17_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-17T21:06:28+05:30",
+      "category": "Markets",
+      "summary": "Apoorva Lakhia's Maatrubhumi: May War Rest in Peace is a gripping war drama inspired by the 2020 Galwan clash, with Salman Khan playing a character inspired by late Colonel B Santosh Babu."
     }
   ]
 }
